@@ -1,0 +1,271 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+.nav{
+    height: 60px;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.925);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.nav a{
+    color: white;
+    text-decoration: none;
+    font-weight: 300;
+}
+
+.nav a:hover{
+    cursor: pointer;
+    color: #b04e25;
+}
+
+.sec {
+    height: 70px;
+    width: 100%;
+    background-color: rgba(70, 69, 69, 0.864);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+.text{
+    width: 80%;
+    color: white;
+    background-color: black;
+    border-radius: 3px;
+    text-align: center;
+}
+.text p{
+    font-size: 15px;
+    font-weight: 100;
+    padding: 5px 10px;
+}
+.text a{
+    color: #0a84ff;
+    text-decoration: none;
+    font-weight: 200;
+    cursor: pointer;
+}
+.text a:hover{
+    text-decoration: underline;
+}
+
+.main{
+    height: 100%;
+    width: 100%;
+    background: url("https://www.apple.com/v/iphone-17-pro/b/images/overview/welcome/hero__bdntboqignj6_medium_2x.jpg");
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: end;
+    gap: 20px;
+    color: white;
+    text-align: center;
+    font-weight: 200;
+
+}
+
+.main button{
+    height: 40px;
+    width: 6rem;
+    border-radius: 20px;
+    border: none;
+    background-color: #0066cc;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+.main button:hover{
+    background-color: white;
+    color: black;
+    border: 3px solid #0066cc;
+}
+
+.main p{
+    height: 20px;
+    width: 80%;
+    font-size: 18px;
+    background-color: black;
+    padding: 0px 80px;
+    border-radius: 2pxpx;
+    margin-bottom: 50px;
+    font-weight: 700;
+}
+
+.section{
+    height: 130%;
+    width: 100%;
+    background-color: #1c1c1e;
+}
+
+.para{
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 500;
+    padding: 50px 0px 20px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.para h2{
+    font-weight: 200;
+    padding-top: 20px;
+}
+
+.para a{
+    color: #0a84ff;
+    text-decoration: none;
+    font-weight: 200;
+    cursor: pointer;
+}
+
+.card1{
+   height: 100%;
+   width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: space-around;
+    overflow: auto;
+    flex-wrap: nowrap;
+    gap: 20px;
+}
+
+.card2{
+    height: 70%;
+    width: 70%;
+    margin-top: 40px;
+    margin-left: 20px;
+    
+    color: white;
+    background: url("./image.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    text-align: center;
+    flex-shrink: 0;
+
+}
+
+.card2 h3{
+    font-size: 25px;
+    font-weight: 700;
+    padding: 30px 0px 20px 0px;
+}
+
+.card3{
+    height: 70%;
+    width: 70%;
+    margin-top: 40px;
+    margin-left: 20px;
+    color: white;
+    background: url("https://www.apple.com/v/iphone-17-pro/b/images/overview/highlights/highlights_chip_endframe__eisesoyz6gia_small_2x.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    text-align: center;
+    flex-shrink: 0;
+
+}
+
+.card3 h3{
+    font-size: 25px;
+    font-weight: 700;
+    padding: 30px 0px 20px 0px;
+}
+
+.card4{
+    height: 70%;
+    width: 70%;
+    margin-top: 40px;
+    margin-left: 20px;
+    color: white;
+    background: url("https://www.apple.com/v/iphone-17-pro/b/images/overview/product-viewer/initial__fo4stdzx5uy6_medium_2x.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    text-align: center;
+    flex-shrink: 0;
+
+}
+.card4 h3{
+    font-size: 25px;
+    font-weight: 700;
+    padding: 30px 0px 20px 0px;
+}
+
+.card5{
+    height: 70%;
+    width: 70%;
+    margin-top: 40px;
+    margin-left: 20px;
+    color: white;
+    background: url("./image\ copy\ 2.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    text-align: center;
+    flex-shrink: 0;
+
+}
+.card5 h3{
+    font-size: 25px;
+    font-weight: 700;
+    padding: 30px 0px 20px 0px;
+}
+
+.card6{
+    height: 70%;
+    width: 70%;
+    margin-top: 40px;
+    margin-left: 20px;
+    color: white;
+    background: url("./image\ copy\ 3.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    text-align: center;
+    flex-shrink: 0;
+
+}
+.card6 h3{
+    font-size: 25px;
+    font-weight: 700;
+    padding: 30px 0px 20px 0px;
+}
+
+.card7{
+    height: 70%;
+    width: 70%;
+    margin-top: 40px;
+    margin-left: 20px;
+    color: white;
+    background: url("./image\ copy\ 4.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    text-align: center;
+    flex-shrink: 0;
+
+}
+.card7 h3{
+    font-size: 25px;
+    font-weight: 700;
+    padding: 30px 0px 20px 0px;
+}
+
